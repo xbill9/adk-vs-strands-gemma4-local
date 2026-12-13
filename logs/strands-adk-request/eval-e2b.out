@@ -1,0 +1,200 @@
+gemma-4-e2b r00 city        pass {'calls': True, 'reply': True, 'time': True} 1.813s
+gemma-4-e2b r00 alias       pass {'calls': True, 'reply': True, 'time': True} 0.812s
+gemma-4-e2b r00 iana        FAIL {'calls': True, 'reply': False, 'time': False} 0.625s
+gemma-4-e2b r00 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 2.436s
+gemma-4-e2b r00 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.465s
+gemma-4-e2b r00 no-tool     pass {'calls': True, 'reply': True} 0.6s
+gemma-4-e2b r00 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.786s
+gemma-4-e2b r00 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.61s
+gemma-4-e2b r00 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.62s
+gemma-4-e2b r00 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.1s
+gemma-4-e2b r01 city        pass {'calls': True, 'reply': True, 'time': True} 0.711s
+gemma-4-e2b r01 alias       pass {'calls': True, 'reply': True, 'time': True} 0.821s
+gemma-4-e2b r01 iana        pass {'calls': True, 'reply': True, 'time': True} 0.95s
+gemma-4-e2b r01 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.734s
+gemma-4-e2b r01 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.433s
+gemma-4-e2b r01 no-tool     pass {'calls': True, 'reply': True} 1.245s
+gemma-4-e2b r01 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.767s
+gemma-4-e2b r01 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.849s
+gemma-4-e2b r01 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.525s
+gemma-4-e2b r01 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.696s
+gemma-4-e2b r02 city        pass {'calls': True, 'reply': True, 'time': True} 0.816s
+gemma-4-e2b r02 alias       pass {'calls': True, 'reply': True, 'time': True} 0.79s
+gemma-4-e2b r02 iana        pass {'calls': True, 'reply': True, 'time': True} 0.95s
+gemma-4-e2b r02 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.789s
+gemma-4-e2b r02 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.522s
+gemma-4-e2b r02 no-tool     pass {'calls': True, 'reply': True} 0.771s
+gemma-4-e2b r02 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.774s
+gemma-4-e2b r02 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.527s
+gemma-4-e2b r02 two-cities  FAIL {'calls': True, 'reply': False, 'time': False} 0.921s
+gemma-4-e2b r02 difference  FAIL {'calls': True, 'reply': False, 'diff': False, 'diff_expected': 17} 0.937s
+gemma-4-e2b r03 city        pass {'calls': True, 'reply': True, 'time': True} 0.809s
+gemma-4-e2b r03 alias       pass {'calls': True, 'reply': True, 'time': True} 0.783s
+gemma-4-e2b r03 iana        pass {'calls': True, 'reply': True, 'time': True} 0.951s
+gemma-4-e2b r03 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.769s
+gemma-4-e2b r03 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.492s
+gemma-4-e2b r03 no-tool     pass {'calls': True, 'reply': True} 0.641s
+gemma-4-e2b r03 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.506s
+gemma-4-e2b r03 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.878s
+gemma-4-e2b r03 two-cities  pass {'calls': True, 'reply': True, 'time': True} 3.509s
+gemma-4-e2b r03 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.046s
+gemma-4-e2b r04 city        pass {'calls': True, 'reply': True, 'time': True} 2.323s
+gemma-4-e2b r04 alias       pass {'calls': True, 'reply': True, 'time': True} 0.716s
+gemma-4-e2b r04 iana        pass {'calls': True, 'reply': True, 'time': True} 1.0s
+gemma-4-e2b r04 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.777s
+gemma-4-e2b r04 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 4.824s
+gemma-4-e2b r04 no-tool     pass {'calls': True, 'reply': True} 0.705s
+gemma-4-e2b r04 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.817s
+gemma-4-e2b r04 follow-up   pass {'calls': True, 'reply': True, 'time': True} 2.081s
+gemma-4-e2b r04 two-cities  FAIL {'calls': True, 'reply': False, 'time': False} 0.922s
+gemma-4-e2b r04 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.084s
+gemma-4-e2b r05 city        pass {'calls': True, 'reply': True, 'time': True} 0.846s
+gemma-4-e2b r05 alias       pass {'calls': True, 'reply': True, 'time': True} 0.838s
+gemma-4-e2b r05 iana        pass {'calls': True, 'reply': True, 'time': True} 0.972s
+gemma-4-e2b r05 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.681s
+gemma-4-e2b r05 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.496s
+gemma-4-e2b r05 no-tool     pass {'calls': True, 'reply': True} 1.04s
+gemma-4-e2b r05 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.616s
+gemma-4-e2b r05 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.713s
+gemma-4-e2b r05 two-cities  FAIL {'calls': True, 'reply': False, 'time': False} 2.949s
+gemma-4-e2b r05 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.094s
+gemma-4-e2b r06 city        pass {'calls': True, 'reply': True, 'time': True} 0.713s
+gemma-4-e2b r06 alias       pass {'calls': True, 'reply': True, 'time': True} 0.785s
+gemma-4-e2b r06 iana        pass {'calls': True, 'reply': True, 'time': True} 0.96s
+gemma-4-e2b r06 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.857s
+gemma-4-e2b r06 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.485s
+gemma-4-e2b r06 no-tool     pass {'calls': True, 'reply': True} 1.191s
+gemma-4-e2b r06 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.795s
+gemma-4-e2b r06 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.806s
+gemma-4-e2b r06 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.531s
+gemma-4-e2b r06 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.046s
+gemma-4-e2b r07 city        pass {'calls': True, 'reply': True, 'time': True} 0.922s
+gemma-4-e2b r07 alias       pass {'calls': True, 'reply': True, 'time': True} 0.784s
+gemma-4-e2b r07 iana        pass {'calls': True, 'reply': True, 'time': True} 0.957s
+gemma-4-e2b r07 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.684s
+gemma-4-e2b r07 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.379s
+gemma-4-e2b r07 no-tool     pass {'calls': True, 'reply': True} 0.704s
+gemma-4-e2b r07 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.795s
+gemma-4-e2b r07 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.583s
+gemma-4-e2b r07 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.246s
+gemma-4-e2b r07 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.046s
+gemma-4-e2b r08 city        pass {'calls': True, 'reply': True, 'time': True} 0.75s
+gemma-4-e2b r08 alias       pass {'calls': True, 'reply': True, 'time': True} 0.696s
+gemma-4-e2b r08 iana        pass {'calls': True, 'reply': True, 'time': True} 0.962s
+gemma-4-e2b r08 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.769s
+gemma-4-e2b r08 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 3.92s
+gemma-4-e2b r08 no-tool     pass {'calls': True, 'reply': True} 1.034s
+gemma-4-e2b r08 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.716s
+gemma-4-e2b r08 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.487s
+gemma-4-e2b r08 two-cities  pass {'calls': True, 'reply': True, 'time': True} 3.417s
+gemma-4-e2b r08 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.068s
+gemma-4-e2b r09 city        pass {'calls': True, 'reply': True, 'time': True} 0.74s
+gemma-4-e2b r09 alias       pass {'calls': True, 'reply': True, 'time': True} 0.786s
+gemma-4-e2b r09 iana        pass {'calls': True, 'reply': True, 'time': True} 1.001s
+gemma-4-e2b r09 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.618s
+gemma-4-e2b r09 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 4.19s
+gemma-4-e2b r09 no-tool     pass {'calls': True, 'reply': True} 0.81s
+gemma-4-e2b r09 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.743s
+gemma-4-e2b r09 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.766s
+gemma-4-e2b r09 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.199s
+gemma-4-e2b r09 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.132s
+gemma-4-e2b r10 city        pass {'calls': True, 'reply': True, 'time': True} 0.821s
+gemma-4-e2b r10 alias       pass {'calls': True, 'reply': True, 'time': True} 0.841s
+gemma-4-e2b r10 iana        pass {'calls': True, 'reply': True, 'time': True} 0.961s
+gemma-4-e2b r10 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.684s
+gemma-4-e2b r10 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.491s
+gemma-4-e2b r10 no-tool     pass {'calls': True, 'reply': True} 0.91s
+gemma-4-e2b r10 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.485s
+gemma-4-e2b r10 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.834s
+gemma-4-e2b r10 two-cities  FAIL {'calls': True, 'reply': False, 'time': False} 0.921s
+gemma-4-e2b r10 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.128s
+gemma-4-e2b r11 city        pass {'calls': True, 'reply': True, 'time': True} 0.838s
+gemma-4-e2b r11 alias       pass {'calls': True, 'reply': True, 'time': True} 0.847s
+gemma-4-e2b r11 iana        pass {'calls': True, 'reply': True, 'time': True} 0.956s
+gemma-4-e2b r11 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.645s
+gemma-4-e2b r11 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.498s
+gemma-4-e2b r11 no-tool     pass {'calls': True, 'reply': True} 0.413s
+gemma-4-e2b r11 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.617s
+gemma-4-e2b r11 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.711s
+gemma-4-e2b r11 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.515s
+gemma-4-e2b r11 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.051s
+gemma-4-e2b r12 city        pass {'calls': True, 'reply': True, 'time': True} 0.721s
+gemma-4-e2b r12 alias       pass {'calls': True, 'reply': True, 'time': True} 0.803s
+gemma-4-e2b r12 iana        pass {'calls': True, 'reply': True, 'time': True} 0.956s
+gemma-4-e2b r12 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.737s
+gemma-4-e2b r12 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.517s
+gemma-4-e2b r12 no-tool     pass {'calls': True, 'reply': True} 0.96s
+gemma-4-e2b r12 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.67s
+gemma-4-e2b r12 follow-up   pass {'calls': True, 'reply': True, 'time': True} 4.883s
+gemma-4-e2b r12 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.586s
+gemma-4-e2b r12 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.937s
+gemma-4-e2b r13 city        pass {'calls': True, 'reply': True, 'time': True} 0.842s
+gemma-4-e2b r13 alias       pass {'calls': True, 'reply': True, 'time': True} 0.718s
+gemma-4-e2b r13 iana        pass {'calls': True, 'reply': True, 'time': True} 0.932s
+gemma-4-e2b r13 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.687s
+gemma-4-e2b r13 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.425s
+gemma-4-e2b r13 no-tool     pass {'calls': True, 'reply': True} 1.233s
+gemma-4-e2b r13 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.672s
+gemma-4-e2b r13 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.868s
+gemma-4-e2b r13 two-cities  pass {'calls': True, 'reply': True, 'time': True} 3.151s
+gemma-4-e2b r13 difference  FAIL {'calls': True, 'reply': False, 'diff': False, 'diff_expected': 17} 0.942s
+gemma-4-e2b r14 city        pass {'calls': True, 'reply': True, 'time': True} 0.764s
+gemma-4-e2b r14 alias       pass {'calls': True, 'reply': True, 'time': True} 0.843s
+gemma-4-e2b r14 iana        pass {'calls': True, 'reply': True, 'time': True} 0.961s
+gemma-4-e2b r14 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.78s
+gemma-4-e2b r14 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.521s
+gemma-4-e2b r14 no-tool     pass {'calls': True, 'reply': True} 1.227s
+gemma-4-e2b r14 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.764s
+gemma-4-e2b r14 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.599s
+gemma-4-e2b r14 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.326s
+gemma-4-e2b r14 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.121s
+gemma-4-e2b r15 city        pass {'calls': True, 'reply': True, 'time': True} 0.864s
+gemma-4-e2b r15 alias       pass {'calls': True, 'reply': True, 'time': True} 0.811s
+gemma-4-e2b r15 iana        pass {'calls': True, 'reply': True, 'time': True} 0.965s
+gemma-4-e2b r15 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.738s
+gemma-4-e2b r15 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.463s
+gemma-4-e2b r15 no-tool     pass {'calls': True, 'reply': True} 0.769s
+gemma-4-e2b r15 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.358s
+gemma-4-e2b r15 follow-up   pass {'calls': True, 'reply': True, 'time': True} 3.993s
+gemma-4-e2b r15 two-cities  pass {'calls': True, 'reply': True, 'time': True} 3.419s
+gemma-4-e2b r15 difference  FAIL {'calls': True, 'reply': False, 'diff': False, 'diff_expected': 17} 0.941s
+gemma-4-e2b r16 city        pass {'calls': True, 'reply': True, 'time': True} 0.896s
+gemma-4-e2b r16 alias       pass {'calls': True, 'reply': True, 'time': True} 0.811s
+gemma-4-e2b r16 iana        pass {'calls': True, 'reply': True, 'time': True} 0.956s
+gemma-4-e2b r16 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.757s
+gemma-4-e2b r16 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.499s
+gemma-4-e2b r16 no-tool     pass {'calls': True, 'reply': True} 1.344s
+gemma-4-e2b r16 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.417s
+gemma-4-e2b r16 follow-up   pass {'calls': True, 'reply': True, 'time': True} 3.703s
+gemma-4-e2b r16 two-cities  pass {'calls': True, 'reply': True, 'time': True} 3.349s
+gemma-4-e2b r16 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.589s
+gemma-4-e2b r17 city        pass {'calls': True, 'reply': True, 'time': True} 0.814s
+gemma-4-e2b r17 alias       pass {'calls': True, 'reply': True, 'time': True} 0.808s
+gemma-4-e2b r17 iana        pass {'calls': True, 'reply': True, 'time': True} 0.962s
+gemma-4-e2b r17 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 3.911s
+gemma-4-e2b r17 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 3.232s
+gemma-4-e2b r17 no-tool     pass {'calls': True, 'reply': True} 0.395s
+gemma-4-e2b r17 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.673s
+gemma-4-e2b r17 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.637s
+gemma-4-e2b r17 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.555s
+gemma-4-e2b r17 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.048s
+gemma-4-e2b r18 city        pass {'calls': True, 'reply': True, 'time': True} 0.856s
+gemma-4-e2b r18 alias       pass {'calls': True, 'reply': True, 'time': True} 0.736s
+gemma-4-e2b r18 iana        pass {'calls': True, 'reply': True, 'time': True} 0.96s
+gemma-4-e2b r18 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 0.779s
+gemma-4-e2b r18 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.409s
+gemma-4-e2b r18 no-tool     pass {'calls': True, 'reply': True} 0.935s
+gemma-4-e2b r18 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.741s
+gemma-4-e2b r18 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.749s
+gemma-4-e2b r18 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.315s
+gemma-4-e2b r18 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.048s
+gemma-4-e2b r19 city        pass {'calls': True, 'reply': True, 'time': True} 0.717s
+gemma-4-e2b r19 alias       pass {'calls': True, 'reply': True, 'time': True} 0.838s
+gemma-4-e2b r19 iana        pass {'calls': True, 'reply': True, 'time': True} 0.956s
+gemma-4-e2b r19 weather     pass {'calls': True, 'reply': True, 'no_weather': True} 3.419s
+gemma-4-e2b r19 both        pass {'calls': True, 'reply': True, 'time': True, 'no_weather': True} 1.468s
+gemma-4-e2b r19 no-tool     pass {'calls': True, 'reply': True} 0.823s
+gemma-4-e2b r19 unknown     pass {'calls': True, 'reply': True, 'no_time': True} 0.81s
+gemma-4-e2b r19 follow-up   pass {'calls': True, 'reply': True, 'time': True} 1.708s
+gemma-4-e2b r19 two-cities  pass {'calls': True, 'reply': True, 'time': True} 1.532s
+gemma-4-e2b r19 difference  pass {'calls': True, 'reply': True, 'diff': True, 'diff_expected': 17} 1.736s
