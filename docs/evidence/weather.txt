@@ -1,0 +1,8 @@
+Strands (ADK request): get_weather called in 24 of 60 weather runs
+Strands (own request): get_weather called in 45 of 60 weather runs
+ADK: get_weather called in 30 of 60 weather runs
+Strands (own request) vs Strands (ADK request): p = 0.000191
+Strands (own request) vs ADK: p = 0.00795
+adk E2B weather: get_weather called in 59 of 60
+strands-adk-request E2B weather: get_weather called in 60 of 60
+strands-own-request E2B weather: get_weather called in 60 of 60

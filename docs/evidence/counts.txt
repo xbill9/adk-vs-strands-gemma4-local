@@ -1,0 +1,14 @@
+# computed from results/*/*.jsonl
+adk e2b: empty reply after tool calls in 6 of 200 runs
+adk e4b: empty reply after tool calls in 20 of 200 runs
+strands-adk-request e2b: empty reply after tool calls in 8 of 200 runs
+strands-adk-request e4b: empty reply after tool calls in 21 of 200 runs
+strands-own-request e2b: empty reply after tool calls in 12 of 200 runs
+strands-own-request e4b: empty reply after tool calls in 31 of 200 runs
+adk: 1111 of 1200 runs passed across the six settings
+strands-adk-request: 1104 of 1200 runs passed across the six settings
+strands-own-request: 1098 of 1200 runs passed across the six settings
+E4B own vs ADK request (Strands): empty replies 31 vs 21 of 200: p = 0.18
+E4B own vs ADK: empty replies 31 vs 20 of 200: p = 0.133
+E2B own vs ADK request (Strands): empty replies 12 vs 8 of 200: p = 0.492
+E4B+E2B pooled own vs ADK request (Strands): empty replies 43 vs 29 of 400: p = 0.108

@@ -1,0 +1,100 @@
+logs/cap-adk.jsonl: 3 requests, logs/cap-strands-adk-request.jsonl: 3 requests
+== request 1: 1 lines differ
+@@ -12,0 +13 @@
++ "stream": false,
+== request 2: 1 lines differ
+@@ -30,0 +31 @@
++ "stream": false,
+== request 3: 1 lines differ
+@@ -30,0 +31 @@
++ "stream": false,
+
+logs/cap-adk.jsonl: 3 requests, logs/cap-strands-own-request.jsonl: 2 requests
+== request 1: 30 lines differ
+@@ -4 +4 @@
+-   "content": "You are a helpful agent who can answer questions about the current time in supported cities. The weather tool does not have a live data provider; clearly tell users when weather data is unavailable.\n\nYou are an agent. Your internal name is \"weather_time_agent\". The description about you is \"Agent to answer questions about the time and weather in a city.\".",
++   "content": "You are a helpful agent who can answer questions about the current time in supported cities. The weather tool does not have a live data provider; clearly tell users when weather data is unavailable.",
+@@ -8 +8,6 @@
+-   "content": "What time is it in Tokyo?",
++   "content": [
++    {
++     "text": "What time is it in Tokyo?",
++     "type": "text"
++    }
++   ],
+@@ -12,0 +18,4 @@
++ "stream": true,
++ "stream_options": {
++  "include_usage": true
++ },
+@@ -16 +25 @@
+-    "description": "Retrieves the current weather report for a specified city.\n\nArgs:\n    city (str): The name of the city for which to retrieve the weather report.\nReturns:\n    A structured error explaining that live weather is not configured.",
++    "description": "Retrieves the current weather report for a specified city.\n\nReturns:\n    A structured error explaining that live weather is not configured.",
+@@ -21 +30 @@
+-       "title": "City",
++       "description": "The name of the city for which to retrieve the weather report.",
+@@ -28 +36,0 @@
+-     "title": "get_weatherParams",
+@@ -36 +44 @@
+-    "description": "Returns the current time in a specified city.\n\nArgs:\n    city (str): The name of the city for which to retrieve the current time.\nReturns:\n    A structured time report or error message.",
++    "description": "Returns the current time in a specified city.\n\nReturns:\n    A structured time report or error message.",
+@@ -41 +49 @@
+-       "title": "City",
++       "description": "The name of the city for which to retrieve the current time.",
+@@ -48 +55,0 @@
+-     "title": "get_current_timeParams",
+@@ -56 +63 @@
+-    "description": "Returns how many hours city_a's clock is ahead of city_b's right now (negative if behind).\n\nArgs:\n    city_a (str): The first city.\n    city_b (str): The second city.\nReturns:\n    The difference in hours, or an error message.",
++    "description": "Returns how many hours city_a's clock is ahead of city_b's right now (negative if behind).\n\nReturns:\n    The difference in hours, or an error message.",
+@@ -61 +68 @@
+-       "title": "City A",
++       "description": "The first city.",
+@@ -65 +72 @@
+-       "title": "City B",
++       "description": "The second city.",
+@@ -73 +79,0 @@
+-     "title": "get_time_differenceParams",
+== request 2: 30 lines differ
+@@ -4 +4 @@
+-   "content": "You are a helpful agent who can answer questions about the current time in supported cities. The weather tool does not have a live data provider; clearly tell users when weather data is unavailable.\n\nYou are an agent. Your internal name is \"weather_time_agent\". The description about you is \"Agent to answer questions about the time and weather in a city.\".",
++   "content": "You are a helpful agent who can answer questions about the current time in supported cities. The weather tool does not have a live data provider; clearly tell users when weather data is unavailable.",
+@@ -8 +8,6 @@
+-   "content": "What time is it in Tokyo?",
++   "content": [
++    {
++     "text": "What time is it in Tokyo?",
++     "type": "text"
++    }
++   ],
+@@ -30,0 +36,4 @@
++ "stream": true,
++ "stream_options": {
++  "include_usage": true
++ },
+@@ -34 +43 @@
+-    "description": "Retrieves the current weather report for a specified city.\n\nArgs:\n    city (str): The name of the city for which to retrieve the weather report.\nReturns:\n    A structured error explaining that live weather is not configured.",
++    "description": "Retrieves the current weather report for a specified city.\n\nReturns:\n    A structured error explaining that live weather is not configured.",
+@@ -39 +48 @@
+-       "title": "City",
++       "description": "The name of the city for which to retrieve the weather report.",
+@@ -46 +54,0 @@
+-     "title": "get_weatherParams",
+@@ -54 +62 @@
+-    "description": "Returns the current time in a specified city.\n\nArgs:\n    city (str): The name of the city for which to retrieve the current time.\nReturns:\n    A structured time report or error message.",
++    "description": "Returns the current time in a specified city.\n\nReturns:\n    A structured time report or error message.",
+@@ -59 +67 @@
+-       "title": "City",
++       "description": "The name of the city for which to retrieve the current time.",
+@@ -66 +73,0 @@
+-     "title": "get_current_timeParams",
+@@ -74 +81 @@
+-    "description": "Returns how many hours city_a's clock is ahead of city_b's right now (negative if behind).\n\nArgs:\n    city_a (str): The first city.\n    city_b (str): The second city.\nReturns:\n    The difference in hours, or an error message.",
++    "description": "Returns how many hours city_a's clock is ahead of city_b's right now (negative if behind).\n\nReturns:\n    The difference in hours, or an error message.",
+@@ -79 +86 @@
+-       "title": "City A",
++       "description": "The first city.",
+@@ -83 +90 @@
+-       "title": "City B",
++       "description": "The second city.",
+@@ -91 +97,0 @@
+-     "title": "get_time_differenceParams",

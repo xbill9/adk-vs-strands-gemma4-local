@@ -24,6 +24,7 @@ make weather                         # E4B's get_weather calls per request shape
 make summary                         # pass counts and failure kinds per results file
 make eval-strands [M=e4b] [MATCH=0]  # rerun the Strands columns (server from either rig: make serve [M=e4b])
 make capture PORT=8099               # log what an SDK sends; set GEMMA_API=http://127.0.0.1:8099/v1 on it
+python3 eval/diff_requests.py logs/cap-adk.jsonl logs/cap-strands-own-request.jsonl   # compare two captures
 ```
 
 The ADK column is run in the ADK repo (`make eval-all` there) and copied into `results/adk/`.
@@ -99,4 +100,4 @@ Fisher exact test, two-sided, on passed / failed runs, each Strands variant agai
 - ⚠️ With no retry on E2B, empty replies after tool calls were 12 with Strands' own request, 8 with ADK's request sent by Strands, and 6 from ADK; the pass counts are 180, 192 and 190 of 200.
 - ❌ The time checks fail on real misreadings, in every variant: E2B giving Chicago's 17:xx as "1:xx PM" (7 runs, own request), or NYC's 19:29 as "11:29 PM" (ADK request). E4B's "other" failures are mostly `follow-up` runs whose first turn came back empty with no retry; the summary sorts a run by its last turn.
 
-Scope: one 4 GB GPU, one llama-server build (b909-7182ef7), Gemma 4 E2B and E4B QAT Q4_0 with QAT drafters, default sampling. All runs were made on 2026-12-12 with the same `serve.sh`. Versions are in `results/host-*.txt`; per-run records in `results/*/*.jsonl`; captured request bodies in `logs/cap-adk.jsonl` and `logs/cap-strands.jsonl`.
+Scope: one 4 GB GPU, one llama-server build (b909-7182ef7), Gemma 4 E2B and E4B QAT Q4_0 with QAT drafters, default sampling. All runs were made on 2026-12-12 with the same `serve.sh`. Versions are in `results/host-*.txt`; per-run records in `results/*/*.jsonl`; captured request bodies in `logs/cap-*.jsonl`, diffed in `docs/evidence/request-diff.txt`.
