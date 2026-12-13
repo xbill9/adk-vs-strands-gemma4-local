@@ -20,7 +20,7 @@ https://github.com/xbill9/adk-vs-strands-gemma4-local
 
 **Sent the same request, the two SDKs agree.** Strands sending ADK's request against ADK itself, at three settings on two models, the largest gap is plain E4B, 150 against 162 of 200 (Fisher's exact test, p = 0.184). Over all six settings ADK passed 1,111 of 1,200 runs and Strands with ADK's request 1,104.
 
-**The two requests differ in four ways.** Strands streams the response; ADK adds a line naming the agent to the system prompt; the tool schemas carry the docstring's argument text in different places; Strands sends the user's text as a list of parts. Neither SDK sends sampling parameters.
+**The two requests differ in four ways.** Strands streams the response; ADK adds a line naming the agent to the system prompt; the tool schemas carry the docstring's argument text in different places; Strands sends the user's text as a list of parts. Both leave sampling to the server's defaults.
 
 **The request decides how often E4B calls the weather tool.** Pooled over its three settings, E4B called `get_weather` in 45 of 60 weather runs with Strands' own request, 24 of 60 with ADK's request sent by Strands (p = 0.000191), and 30 of 60 from ADK (p = 0.00795). The same SDK flips with the request, so the request is what moves it.
 
@@ -56,7 +56,7 @@ The tools are the same code in both agents, and so are the instruction, the retr
 #### Step 2 — The Machine
 
 ```plaintext
-$ grep -E '^(strands-agents|openai |llama-server|Model name|version:|Name: |Version: |Python )' docs/evidence/host.txt
+$ grep -E "^(strands-agents|openai |llama-server|Model name|version:|Name: |Version: |Python )" docs/evidence/host.txt
 strands-agents 1.69.0
 openai 3.46.0
 llama-server b909-7182ef7 /home/xbill/models/gemma-4-E2B-it-qat-q4_0-exact-v2/gemma-4-E2B-it-q4_0-exact.gguf
@@ -114,7 +114,7 @@ Four differences:
 | User message | a string | a list of text parts |
 | Response | one JSON body | streamed |
 
-Neither sends temperature, top-k or top-p, so both run at the server's defaults.
+Both requests leave out temperature, top-k and top-p, so both run at the server's defaults.
 
 ---
 
