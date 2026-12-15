@@ -32,7 +32,10 @@ RIGS = [
 
 def load(d, k):
     p = os.path.join(d, k + ".jsonl")
-    return [json.loads(line) for line in open(p)] if os.path.exists(p) else []
+    if not os.path.exists(p):
+        return []
+    with open(p) as fh:
+        return [json.loads(line) for line in fh]
 
 
 R = {(rig, k): load(d, pre + k) for rig, d, pre in RIGS for k, _ in SETTINGS}
@@ -88,7 +91,6 @@ for k, _ in SETTINGS:
             na, nb = len(R[a]), len(R[b])
             p = fisher_exact([[ok[a], na - ok[a]], [ok[b], nb - ok[b]]])[1]
             out.append(f"- {k}: {rig} {ok[a]}/{na} vs ADK {ok[b]}/{nb}: p = {p:.3g}")
-open(os.path.join(RES, "RESULTS.md"), "w").write(
-    "\n".join(out) + "\n"
-)
+with open(os.path.join(RES, "RESULTS.md"), "w") as fh:
+    fh.write("\n".join(out) + "\n")
 print("\n".join(out))

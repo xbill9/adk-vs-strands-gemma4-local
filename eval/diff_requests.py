@@ -16,8 +16,14 @@ def norm(b):
 
 
 a_path, b_path = sys.argv[1], sys.argv[2]
-A = [json.loads(line)["body"] for line in open(a_path)]
-B = [json.loads(line)["body"] for line in open(b_path)]
+
+
+def bodies(path):
+    with open(path) as fh:
+        return [json.loads(line)["body"] for line in fh]
+
+
+A, B = bodies(a_path), bodies(b_path)
 print(f"{a_path}: {len(A)} requests, {b_path}: {len(B)} requests")
 for i, (a, b) in enumerate(zip(A, B)):
     d = list(difflib.unified_diff(norm(a).splitlines(), norm(b).splitlines(), a_path, b_path, lineterm="", n=0))

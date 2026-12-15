@@ -11,6 +11,12 @@ from scipy.stats import fisher_exact
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "..", "results")
 
+
+def read(path):
+    with open(path) as fh:
+        return [json.loads(line) for line in fh]
+
+
 S = ["e4b", "e4b-retry", "e4b-retry-difftool"]
 RIGS = [
     ("Strands (ADK request)", os.path.join(RES, "strands-adk-request"), ""),
@@ -22,7 +28,7 @@ for name, d, pre in RIGS:
     w = [
         r
         for f in S
-        for r in map(json.loads, open(os.path.join(d, pre + f + ".jsonl")))
+        for r in read(os.path.join(d, pre + f + ".jsonl"))
         if r["case"] == "weather"
     ]
     c = sum(any(x[0] == "get_weather" for x in r["calls"]) for r in w)
