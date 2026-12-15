@@ -26,7 +26,18 @@ def bodies(path):
 A, B = bodies(a_path), bodies(b_path)
 print(f"{a_path}: {len(A)} requests, {b_path}: {len(B)} requests")
 for i, (a, b) in enumerate(zip(A, B)):
-    d = list(difflib.unified_diff(norm(a).splitlines(), norm(b).splitlines(), a_path, b_path, lineterm="", n=0))
-    print(f"== request {i + 1}: " + ("identical" if not d else f"{sum(1 for x in d if x[:1] in '+-' and x[:3] not in ('+++', '---'))} lines differ"))
+    d = list(
+        difflib.unified_diff(
+            norm(a).splitlines(), norm(b).splitlines(), a_path, b_path, lineterm="", n=0
+        )
+    )
+    print(
+        f"== request {i + 1}: "
+        + (
+            "identical"
+            if not d
+            else f"{sum(1 for x in d if x[:1] in '+-' and x[:3] not in ('+++', '---'))} lines differ"
+        )
+    )
     for line in d[2:]:
         print(line)

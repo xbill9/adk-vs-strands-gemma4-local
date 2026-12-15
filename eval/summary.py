@@ -36,13 +36,19 @@ def main():
     for f in sorted(
         glob.glob(
             os.path.join(
-                os.path.dirname(os.path.abspath(__file__)), "..", "results", "*", "*.jsonl"
+                os.path.dirname(os.path.abspath(__file__)),
+                "..",
+                "results",
+                "*",
+                "*.jsonl",
             )
         )
     ):
         with open(f) as fh:
             R = [json.loads(line) for line in fh]
-        name = os.path.relpath(f, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results"))[:-6]
+        name = os.path.relpath(
+            f, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
+        )[:-6]
         cases = list(dict.fromkeys(r["case"] for r in R))
         n = collections.Counter(r["case"] for r in R)
         print(
